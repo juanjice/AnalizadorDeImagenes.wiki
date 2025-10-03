@@ -4,9 +4,10 @@ Historias de usuario
 
 | Equiqueta Historia  | Historia | 
 |---|---|
-| HU01  |Como usuario final quiero seleccionar una imagen y pedir que se analice para obtener las etiquetas que describen su conentido   |   
-| HU02  | Como usuario final quiero ver el progreso del analisis de la imagen, para saber que resultado detecto la IA   |
-| HU03  | Como usuario final quiero ver el historial de las imagenes analizadas a la fecha para revisar que resultados pasados se analizaron  |   
+| HU01  |Como usuario final quiero seleccionar una imagen y pedir que se analice para posteriormente obtener las etiquetas que describen su conentido   |   
+| HU02  | Como usuario final quiero ver el progreso del analisis de la imagen , para saber si cuando estara el resultado del progreso de la iamgen  |
+| HU03  | Como usuario final quiero ver el resultado del analisis de la imagen , para saber que resultado detecto la IA   |
+| HU04  | Como usuario final quiero ver el historial de las imagenes analizadas a la fecha para revisar que resultados pasados se analizaron  |   
 
 Criterios de acceptation
 HU01
