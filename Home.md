@@ -1,4 +1,8 @@
 AnalizadorDeImagenes wiki!
+Contenido
+* Metodologia
+* Historias de usuario
+* Arquitectura propuesta
 
 Historias de usuario
 
