@@ -2,6 +2,6 @@ Tenemos varios servicios expuestos en docker compose corriendo bajo la misma red
 
 <img width="1252" height="769" alt="image" src="https://github.com/user-attachments/assets/2f07bb23-6668-4dca-8bc7-3c8ec167f408" />
 
-La base de datos esta compuesta por dos tablas , image, que contiene toda la informacion de las imagenes e image_tag, la cual guarda los tags despues del procesamiento.Es una relacion uno a muchos, una imagen puede tener muchos tags.
+La base de datos esta compuesta por dos tablas , image, que contiene toda la informacion de las imagenes(ubicacion en el s3, tamaño, extension,fechas ,etc ) e image_tag, la cual guarda los tags despues del procesamiento(label y confidence).Es una relacion uno a muchos, una imagen puede tener muchos tags.
 
 <img width="384" height="265" alt="image" src="https://github.com/user-attachments/assets/4717976f-9e02-4b07-8d46-bd560f4ecca5" />
