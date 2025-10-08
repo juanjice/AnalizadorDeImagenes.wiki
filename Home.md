@@ -35,7 +35,7 @@ Supongamos que nuestro backend esta arriba pero inducimos errores directamente e
 
 <img width="798" height="286" alt="image" src="https://github.com/user-attachments/assets/2bd690c8-af55-4884-b11a-56f1a5cc6828" />
 
-Para mas informaciòn consultar la documentaciòn de la API en swagger.
+Para mas informaciòn consultar la documentaciòn de la API en swagger(No me da el tiempo para documentarla :cactus: ).
 
 
 
