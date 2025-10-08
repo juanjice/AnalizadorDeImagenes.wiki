@@ -21,3 +21,8 @@ Entonces responde 202 con { jobId, statusUrl } y NO bloquea esperando a la IA.
   * Dado que la imagen es válida
 Cuando se crea el job
 Entonces el archivo queda almacenado en el object storage (p. ej., MinIO/S3) con un key único y el job queda pending. 
+
+### Requerimientos funcionales
+#### HU001
+#### HU002
+#### HU003
