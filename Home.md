@@ -21,3 +21,17 @@ Al hacer click en analizar imagen en la parte inferior se mostrara un mensaje co
 <img width="818" height="319" alt="image" src="https://github.com/user-attachments/assets/d67615e5-eded-4cdc-b9ad-461940ae648f" />
 <img width="1198" height="861" alt="image" src="https://github.com/user-attachments/assets/73a8dd63-60df-4618-856a-f2fcf8d99fc8" />
 
+Notas imporantes.
+Tanto el frontEnd como el backend estan protegidos con validaciones y errores.
+Por ejemplo si nuestro backend estuviera abajo en el frontend veriamos mensajes de este estilo:
+<img width="881" height="737" alt="image" src="https://github.com/user-attachments/assets/914d99ef-d25a-4295-94a0-2d143049598a" />
+Supongamos que nuestro backend esta arriba pero inducimos errores directamente en esta capa, estos errores tambien los manejamos, todo gracias a que la logica de los errores en el backend esta encapsulada en un controller advice.
+1. Error en el que no se envia ninguna archivo al backend.
+<img width="798" height="286" alt="image" src="https://github.com/user-attachments/assets/3257970f-ebef-40f1-8583-32a4b42937a7" />
+2. Error en el que enviamos un archivo invalido.
+<img width="798" height="286" alt="image" src="https://github.com/user-attachments/assets/2bd690c8-af55-4884-b11a-56f1a5cc6828" />
+Para mas informaciòn consultar la documentacion de la API.
+
+
+
+
