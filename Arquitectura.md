@@ -1,6 +1,6 @@
 Tenemos varios servicios expuestos en docker compose corriendo bajo la misma red local, El frontEnd se comunica con el backend para hacer todas las peticiones y a minio S3 , para el acceso a las imagenes. El backend a su vez comunica con el servicio de minio que simula el comportamiento de un bucket S3 en este bucket se guardaran todas las imagenes, el bakend dispara una peticion asincrona a red panda despues de haber guardado la imagen en la base de datos y en minio,red panda simula el comportamiento de apache kafka, esto encola un proceso, que despues es consumido por el mismo backend y conecta con Open AI para obtener la respuesta, una vez se haya completado el proceso el backend actualizara la base de datos con el status a COMPLETED. El frontEnd hace un "polling" al backend constantemente cuando estamos en la pestaña de resultado, esto simula el comportamiento de saber si ya ha terminado el estado a completado.
 
-<img width="1185" height="722" alt="image" src="https://github.com/user-attachments/assets/5f6ce3f3-056b-4d21-83ca-3ca669cdb027" />
+<img width="1252" height="769" alt="image" src="https://github.com/user-attachments/assets/2f07bb23-6668-4dca-8bc7-3c8ec167f408" />
 
 La base de datos esta compuesta por dos tablas , image, que contiene toda la informacion de las imagenes e image_tag, la cual guarda los tags despues del procesamiento.Es una relacion uno a muchos, una imagen puede tener muchos tags.
 
