@@ -4,7 +4,9 @@ Contenido
 * [Historias de usuario ](https://github.com/juanjice/AnalizadorDeImagenes/wiki/Metodologia-de-trabajo)
 * [Metodologia ramas](https://github.com/juanjice/AnalizadorDeImagenes/wiki/Arquitectura)
 
-El uso de la aplicacin es muy simple, el frontEnd que por defecto sale en el puerto 5173 , por defecto siempre nos mostrara el componente de drag and drop, se puede arrastrar la imagen o hacer click en elegir imagen. Observe que cuando se abre por medio de "Elegir imagen" , el explorador de archivos solo mostrar los archivos validos como imagen, de igual forma cuando se intente arrastrar un archivo que no coincida con la extension se nos indicara un mensaje de error, la misma validacion aplica pra el tamaño del archivo el cual no puede superar los 10MB. En la misma pestaña encontrara un boton pra limpiar, en caso de querer cambiar la imagen, como paso final al hacer click en analizar imagen la imagen se guardara en el backend y empezara el procesamiento.
+## Uso de la aplicacion
+
+Para acceder a la aplicacion dirigase a localhost:5173(configuracion por defecto), por defecto siempre nos mostrara el componente de drag and drop en la pagina de inicio, se puede arrastrar la imagen o hacer click en elegir imagen. Observe que cuando se abre por medio de "Elegir imagen" , el explorador de archivos solo mostrar los archivos validos como imagen, de igual forma cuando se intente arrastrar un archivo que no coincida con la extension se nos indicara un mensaje de error, la misma validacion aplica pra el tamaño del archivo el cual no puede superar los 10MB. En la misma pestaña encontrara un boton pra limpiar, en caso de querer cambiar la imagen, como paso final al hacer click en analizar imagen la imagen se guardara en el backend y empezara el procesamiento.
 
 <img width="934" height="619" alt="image" src="https://github.com/user-attachments/assets/232137b0-1cc3-4254-bfd7-daade6018400" />
 <img width="936" height="773" alt="image" src="https://github.com/user-attachments/assets/16dafb1f-6e3b-42fe-b63c-52641a6de750" />
