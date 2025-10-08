@@ -16,3 +16,8 @@ Para acceder a la aplicacion dirigase a localhost:5173(configuracion por defecto
 <img width="1018" height="562" alt="image" src="https://github.com/user-attachments/assets/14f0eca9-6d32-4b1f-b1c1-4647faa492b1" />
 4.Logica en codigo del frontEnd asociada
 <img width="662" height="488" alt="image" src="https://github.com/user-attachments/assets/f49653af-0ec7-4179-bed6-2446e50da9f4" />
+
+Al hacer click en analizar imagen en la parte inferior se mostrara un mensaje con la informacion de la solicitud, esto no mostrara los resultados, ya que esto dispara un encolamiento de una tarea, al hacer click en Ver estado nos dirigira a una pagina donde se hace un "polling" a un endpoint del backend verificando que la tarea de procesar la iamgen con la IA haya sido correcto.
+<img width="818" height="319" alt="image" src="https://github.com/user-attachments/assets/d67615e5-eded-4cdc-b9ad-461940ae648f" />
+<img width="1198" height="861" alt="image" src="https://github.com/user-attachments/assets/73a8dd63-60df-4618-856a-f2fcf8d99fc8" />
+
