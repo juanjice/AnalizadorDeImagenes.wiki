@@ -17,7 +17,7 @@ Para acceder a la aplicacion dirigase a localhost:5173(configuracion por defecto
 4.Logica en codigo del frontEnd asociada
 <img width="662" height="488" alt="image" src="https://github.com/user-attachments/assets/f49653af-0ec7-4179-bed6-2446e50da9f4" />
 
-Al hacer click en analizar imagen en la parte inferior se mostrara un mensaje con la informacion de la solicitud, esto no mostrara los resultados, ya que esto dispara un encolamiento de una tarea, al hacer click en Ver estado nos dirigira a una pagina donde se hace un "polling" a un endpoint del backend verificando que la tarea de procesar la iamgen con la IA haya sido correcto.
+Al hacer click en analizar imagen en la parte inferior se mostrara un mensaje con la informacion de la solicitud, esto no mostrara los resultados, ya que esto dispara un encolamiento de una tarea, al hacer click en Ver estado nos dirigira a una pagina donde se hace un "polling" a un endpoint del backend verificando que la tarea de procesar la iamgen con la IA haya sido correcto, esta pagina solo se puede acceder al hacer boton en el click de ver estado asi que asegurese de guardar el id de la imagen para complementarlo en la url localhost/images/<id-imagen>, ya que el boton de historial no esta habilitado, ya que era una funcionalidad adicional que no se alcanzo a finalizar.
 <img width="818" height="319" alt="image" src="https://github.com/user-attachments/assets/d67615e5-eded-4cdc-b9ad-461940ae648f" />
 <img width="1198" height="861" alt="image" src="https://github.com/user-attachments/assets/73a8dd63-60df-4618-856a-f2fcf8d99fc8" />
 
