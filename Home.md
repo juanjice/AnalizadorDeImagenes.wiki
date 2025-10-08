@@ -1,8 +1,8 @@
 AnalizadorDeImagenes wiki!
 Contenido
-* Metodologia
+* Metodologia 
 * Historias de usuario
-* Arquitectura propuesta
+* [Arquitectura propuesta ](https://github.com/juanjice/AnalizadorDeImagenes/wiki/Arquitectura)
 
 Historias de usuario
 
